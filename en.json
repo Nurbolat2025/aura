@@ -1,0 +1,50 @@
+{
+  "app": {
+    "title": "AURA — digital safety and wellbeing",
+    "analyze": "Analyze",
+    "sos": "SOS",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+
+  "inputs": {
+    "screenMinutes": "Minutes the screen has been on",
+    "movement": "Movement detected",
+    "appType": "Application type",
+    "appSwitches": "How many times you switched apps in the last 10 minutes",
+    "message": "Message or link for checking"
+  },
+
+  "states": {
+    "neutral": "Neutral state",
+    "focus": "Focus and concentration",
+    "passive_consumption": "Passive content consumption",
+    "digital_stagnation": "Long usage without movement",
+    "cognitive_fatigue": "Cognitive fatigue",
+    "recovery": "Recovery"
+  },
+
+  "messages": {
+    "health": "You have been inactive for a long time. A short break may help.",
+    "focus": "Maintaining focus is important right now. AURA will stay silent.",
+    "silence": "AURA decided to stay silent to avoid distraction."
+  },
+
+  "fraud": {
+    "LOW": "This message looks suspicious. Please be cautious.",
+    "MEDIUM": "High risk of fraud. Do not open links or enter any data.",
+    "HIGH": "Very high risk of fraud! Do not respond or share any information."
+  },
+
+  "sos": {
+    "confirm": "Are you sure you want to send an SOS signal?",
+    "cooldown": "An SOS signal was sent recently. Please wait.",
+    "sent": "SOS signal sent. We recommend contacting trusted people or emergency services."
+  },
+
+  "system": {
+    "risk": "Risk level",
+    "state": "State",
+    "result": "Analysis result"
+  }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>AURA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+	<link rel="manifest" href="manifest.json">
+
+
+    <!-- Core logic -->
+    <script defer src="core/engine.js"></script>
+    <script defer src="core/memory.js"></script>
+    <script defer src="core/sos.js"></script>
+    <script defer src="core/fraud.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>AURA</h1>
+    <p class="subtitle">Цифровая безопасность и состояние</p>
+
+    <!-- Language -->
+    <label>Language / Тіл / Язык</label>
+    <select id="lang">
+        <option value="ru">Русский</option>
+        <option value="kz">Қазақша</option>
+        <option value="en">English</option>
+    </select>
+
+    <!-- Screen time -->
+    <label>Минут экран включён</label>
+    <input type="number" id="screen" placeholder="Например: 120">
+
+    <!-- Movement -->
+    <label class="checkbox">
+        <input type="checkbox" id="movement">
+        Было движение
+    </label>
+
+    <!-- App type -->
+    <label>Тип приложения</label>
+    <select id="appType">
+        <option value="work">Work</option>
+        <option value="social">Social</option>
+        <option value="other">Other</option>
+    </select>
+
+    <!-- Switches -->
+    <label>Сколько раз вы переключали приложения за последние 10 минут</label>
+    <input type="number" id="switches" placeholder="Например: 3">
+
+    <!-- Fraud -->
+    <label>Message / Link (for fraud check)</label>
+    <textarea id="fraudInput" placeholder="Вставьте текст или ссылку"></textarea>
+
+    <!-- Buttons -->
+    <button class="btn analyze" onclick="analyze()">Анализировать</button>
+    <button class="btn sos" onclick="triggerSOS()">SOS</button>
+
+    <!-- Result -->
+    <div class="result" id="result">
+        <div id="state">STATE: —</div>
+        <div id="risk">RISK: —</div>
+        <div id="advice">—</div>
+    </div>
+
+</div>
+
+</body>
+</html>
